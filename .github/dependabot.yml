@@ -9,6 +9,9 @@ updates:
       # okhttp and mockwebserver3 must move together.
       okhttp:
         patterns: ["com.squareup.okhttp3:*"]
+      # The Kotlin plugin and the serialization plugin share one version.
+      kotlin:
+        patterns: ["org.jetbrains.kotlin.*"]
     ignore:
       # Toolchain: AGP 9, Gradle 9.6+, Kotlin 2.3+ and compileSdk 37 are
       # upgraded together on purpose, not one by one.
@@ -16,7 +19,7 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "com.android.*"
         update-types: ["version-update:semver-major"]
-      - dependency-name: "org.jetbrains.kotlin*"
+      - dependency-name: "org.jetbrains.kotlin.*"
         update-types: ["version-update:semver-major", "version-update:semver-minor"]
       # 1.10+ needs a newer Kotlin than 2.2.
       - dependency-name: "org.jetbrains.kotlinx:kotlinx-serialization-json"
