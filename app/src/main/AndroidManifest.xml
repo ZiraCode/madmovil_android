@@ -9,6 +9,11 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <!-- To tell "no connection" apart from a server error. -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Added by MapLibre, which never uses it (neither its code nor its
+         native library touch Wi-Fi APIs; a leftover of old telemetry). -->
+    <uses-permission
+        android:name="android.permission.ACCESS_WIFI_STATE"
+        tools:node="remove" />
     <!-- "Near you": one position when the user asks, through the system
          LocationManager. Approximate is enough; precise is optional. -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
