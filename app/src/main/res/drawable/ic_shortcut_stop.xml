@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icon of a stop shortcut (launcher long-press and pinned): a bus stop
+     sign on the brand terracotta. Not tintable on purpose. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#8A4A2B"
+        android:pathData="M24,0A24,24 0,1 1,24 48A24,24 0,1 1,24 0Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M17,11H31A2,2 0,0 1,33 13V22A2,2 0,0 1,31 24H17A2,2 0,0 1,15 22V13A2,2 0,0 1,17 11ZM24,24V37M19,37H29M20,17.5H28"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

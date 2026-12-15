@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small line chip for chip rows; colours are set in code. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_line_chip"
+    android:gravity="center"
+    android:minWidth="36dp"
+    android:paddingStart="6dp"
+    android:paddingTop="2dp"
+    android:paddingEnd="6dp"
+    android:paddingBottom="2dp"
+    android:textAppearance="?attr/textAppearanceLabelLarge"
+    android:textStyle="bold" />

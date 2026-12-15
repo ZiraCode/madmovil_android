@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stop screen overflow: the secondary actions, with their names. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_map"
+        android:title="@string/map_open_stop" />
+    <item
+        android:id="@+id/action_share"
+        android:title="@string/share_stop" />
+    <item
+        android:id="@+id/action_pin"
+        android:title="@string/pin_stop" />
+</menu>

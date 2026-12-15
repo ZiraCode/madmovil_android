@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thin status strip on top of a list ("Offline"): once, not on every card. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/text"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:accessibilityLiveRegion="polite"
+    android:background="@drawable/bg_banner"
+    android:drawablePadding="10dp"
+    android:gravity="center_vertical"
+    android:minHeight="40dp"
+    android:paddingStart="14dp"
+    android:paddingTop="6dp"
+    android:paddingEnd="14dp"
+    android:paddingBottom="6dp"
+    android:textAppearance="?attr/textAppearanceBodyMedium"
+    android:textColor="?attr/colorOnSurfaceVariant"
+    app:drawableStartCompat="@drawable/ic_cloud_off"
+    app:drawableTint="?attr/colorOnSurfaceVariant" />

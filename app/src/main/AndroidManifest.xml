@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- MadMovil is a client of api.madmovil.es, so unlike the rest of the
+         ZiraCode series it needs the network. It only talks to the madmovil
+         API, its own map tiles and, only when creating the favourites sync
+         copy, Cloudflare Turnstile. No analytics, no ads, no third parties. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- To tell "no connection" apart from a server error. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- "Near you": one position when the user asks, through the system
+         LocationManager. Approximate is enough; precise is optional. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-feature
+        android:name="android.hardware.location"
+        android:required="false" />
+    <!-- Arrival alert (M6): a foreground service that follows the vehicle the
+         user asked about, with a countdown notification and a final ring.
+         Notifications are asked for only when the first alert is set. The
+         wake lock keeps the 30 s check alive with the screen off and never
+         outlives the alerts (60 min at most). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Android 16 Live Updates: the arrival countdown in the status bar and
+         on the lock screen (normal permission, the user can turn it off). -->
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <!-- Backups: allowBackup="false" already covers Android 11 and earlier,
+         so lint's DataExtractionRules (fullBackupContent) does not apply. -->
+    <application
+        android:name=".MadMovilApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        tools:ignore="DataExtractionRules"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MadMovil">
+
+        <!-- Only the launcher activity is exported. Free orientation:
+             MadMovil is responsive (phones in both orientations, tablets). -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.stop.StopActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ui.search.SearchActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
+
+        <activity
+            android:name=".ui.line.LineActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ui.map.MapActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ui.settings.TurnstileActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".alert.ArrivalAlertService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Tracks the bus or train the user chose on the arrivals board and notifies when it is a chosen number of minutes away. Started only by the user, one service for at most two alerts, ends by itself after 60 minutes." />
+        </service>
+
+        <!-- Home screen widget (M6): a favourite stop and its next arrivals. -->
+        <receiver
+            android:name=".widget.FavoriteStopWidget"
+            android:exported="false"
+            android:label="@string/widget_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_stop_info" />
+        </receiver>
+
+        <!-- Exported: the launcher opens it when the widget is placed. -->
+        <activity
+            android:name=".widget.WidgetConfigActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:taskAffinity="">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.settings.SettingsActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ui.fares.FaresActivity"
+            android:exported="false"
+            android:label="@string/fares_title" />
+    </application>
+</manifest>

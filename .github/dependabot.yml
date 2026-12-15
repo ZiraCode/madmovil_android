@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # Gradle dependencies (versions are pinned on purpose: review each update)
+  - package-ecosystem: gradle
+    directory: /
+    schedule:
+      interval: weekly
+  # CI actions
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

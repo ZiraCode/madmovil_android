@@ -1,0 +1,38 @@
+<resources>
+    <!-- Brand color: the madmovil.es terracotta (#8A4A2B, logo and
+         theme_color of the web). The md_* palette below was generated from it
+         with Google's material-color-utilities: primary tones keep the seed
+         chroma (40/100/90/10), the rest is the standard Tonal Spot scheme. -->
+    <color name="ic_launcher_background">#8A4A2B</color>
+
+    <!-- Logo colors of the web (favicon.svg), for the launcher icon -->
+    <color name="logo_body">#FAF7F2</color>
+    <color name="logo_window">#26221E</color>
+    <color name="logo_light">#D9A253</color>
+
+    <!-- Material 3 palette, light theme -->
+    <color name="md_primary">#8E4D2E</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#FFDBCC</color>
+    <color name="md_on_primary_container">#351000</color>
+    <color name="md_secondary">#76574A</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#FFDBCC</color>
+    <color name="md_on_secondary_container">#5D4034</color>
+    <color name="md_surface">#FFF8F6</color>
+    <color name="md_on_surface">#221A16</color>
+    <color name="md_on_surface_variant">#52443D</color>
+    <color name="md_surface_container_lowest">#FFFFFF</color>
+    <color name="md_surface_container_low">#FFF1EC</color>
+    <color name="md_surface_container">#FCEAE4</color>
+    <color name="md_surface_container_high">#F6E5DE</color>
+    <color name="md_surface_container_highest">#F1DFD8</color>
+    <color name="md_outline">#85736C</color>
+    <color name="md_outline_variant">#D8C2BA</color>
+
+    <!-- Home header band (title and search): the brand terracotta, white text,
+         and a light search field inside it -->
+    <color name="home_band">#8A4A2B</color>
+    <color name="on_home_band">#FFFFFF</color>
+    <color name="home_search">@color/md_surface</color>
+</resources>

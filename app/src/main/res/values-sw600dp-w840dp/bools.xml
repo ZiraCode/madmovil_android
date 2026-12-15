@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A tablet (not a phone on its side) at least 840 dp wide: map beside the content. -->
+    <bool name="two_pane">true</bool>
+</resources>

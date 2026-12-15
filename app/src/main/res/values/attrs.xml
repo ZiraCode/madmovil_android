@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ui/common/FlowRow: gaps between items and between lines (may be negative).
+         Both attributes already exist in Material (dimensions): reused, not redeclared. -->
+    <declare-styleable name="FlowRow">
+        <attr name="itemSpacing" />
+        <attr name="lineSpacing" />
+    </declare-styleable>
+</resources>

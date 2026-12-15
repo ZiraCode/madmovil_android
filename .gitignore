@@ -1,0 +1,28 @@
+# Build
+.gradle/
+build/
+app/build/
+
+# IDE
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local
+local.properties
+.DS_Store
+
+# Signing keys: never in the repository
+*.jks
+*.keystore
+keystore.properties
+
+# Local Claude Code settings
+.claude/
+
+# Private development notes: they live only on the developer's machine
+/*.md
+!README.md
+!README.es.md

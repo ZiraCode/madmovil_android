@@ -1,0 +1,452 @@
+<resources>
+    <!-- Español -->
+    <string name="app_name">MadMovil</string>
+
+    <string name="back">Atrás</string>
+
+    <string name="network_emt">Bus EMT</string>
+    <string name="network_urban">Bus urbano</string>
+    <string name="network_interurban">Bus interurbano</string>
+    <string name="network_light_rail">Metro Ligero</string>
+    <string name="network_metro">Metro</string>
+    <string name="network_cercanias">Cercanías</string>
+    <string name="network_crtm">CRTM</string>
+
+    <string name="loading_arrivals">Cargando llegadas</string>
+    <string name="board_empty">No hay llegadas en los próximos minutos</string>
+    <string name="realtime_unavailable">Ahora no hay tiempo real para esta parada: se muestra el horario</string>
+    <string name="no_schedule_data">Esta red no tiene horarios publicados ahora mismo. Las llegadas en directo siguen funcionando.</string>
+    <string name="retry">Reintentar</string>
+
+    <string name="realtime_live">En directo</string>
+    <string name="realtime_scheduled">Programado</string>
+    <string name="minutes_short">%1$d min</string>
+    <string name="arriving">Llega</string>
+    <string name="beyond_horizon">+45 min</string>
+    <string name="canceled">Cancelado</string>
+    <string name="added_train">Refuerzo</string>
+    <string name="platform">Vía %1$s</string>
+    <string name="platform_metro">Andén %1$s</string>
+    <string name="delay_minutes">%1$d min de retraso</string>
+    <string name="stale_timetable">Horario caducado</string>
+    <string name="no_destination">Destino no disponible</string>
+    <string name="arrival_a11y">Línea %1$s hacia %2$s, %3$s, %4$s</string>
+    <plurals name="minutes_a11y">
+        <item quantity="one">en %d minuto</item>
+        <item quantity="other">en %d minutos</item>
+        <item quantity="many">en %d minutos</item>
+    </plurals>
+    <string name="arriving_a11y">llegando ahora</string>
+    <string name="beyond_horizon_a11y">en más de 45 minutos</string>
+
+    <string name="problem_offline">Sin conexión. Se ve lo último recibido.</string>
+    <string name="problem_rate_limited">En pausa por exceso de consultas · sigue a las %1$s</string>
+    <string name="problem_unavailable">Sin datos de la fuente · reintento a las %1$s</string>
+    <string name="problem_not_found">Esta parada ya no existe</string>
+    <string name="problem_server">Sin datos ahora · reintentando</string>
+    <string name="problem_bad_response">Sin datos ahora</string>
+    <string name="tab_arrivals">Llegadas</string>
+    <string name="tab_timetable">Horario</string>
+    <string name="tab_lines">Líneas</string>
+    <string name="tab_transfers">Transbordos</string>
+
+    <string name="schedule_next">Próximas 2 h</string>
+    <string name="schedule_today">Hoy</string>
+    <string name="schedule_tomorrow">Mañana</string>
+    <string name="schedule_empty">No hay salidas en este intervalo</string>
+    <string name="schedule_no_timetables">Esta red no tiene horarios publicados ahora mismo.</string>
+    <string name="schedule_calendar_fallback">Algunas horas salen de un calendario caducado y pueden haber cambiado.</string>
+    <string name="departure_a11y">%1$s, línea %2$s hacia %3$s</string>
+
+    <string name="headsign_to">Hacia %1$s</string>
+    <string name="frequency_range">Cada %1$d–%2$d min</string>
+    <string name="frequency_every">Cada %1$d min</string>
+    <string name="day_weekday">laborables</string>
+    <string name="day_saturday">sábados</string>
+    <string name="day_holiday">domingos y festivos</string>
+    <string name="lines_empty">No hay líneas en esta parada</string>
+
+    <string name="transfers_stops_heading">Paradas cercanas</string>
+    <string name="transfers_empty">No hay otras paradas a menos de 300 m</string>
+    <string name="transfers_degraded">Alguna red no responde: la lista puede estar incompleta.</string>
+    <string name="more_lines">+%1$d</string>
+    <string name="line_a11y">Línea %1$s</string>
+    <string name="lines_list_a11y">%1$s. Líneas: %2$s</string>
+    <string name="share_stop">Compartir parada</string>
+    <string name="share_stop_text">%1$s (parada %2$s), llegadas en directo: %3$s</string>
+    <string name="filter_all_lines">Todas</string>
+    <string name="filter_line_a11y">Mostrar solo la línea %1$s</string>
+    <string name="board_empty_line">Ahora no hay llegadas de la línea %1$s</string>
+    <string name="board_next_pass">Próximo paso previsto: %1$s</string>
+    <string name="schedule_empty_line">No hay salidas de la línea %1$s en este intervalo</string>
+    <string name="line_next_pass">Próximo paso: %1$s</string>
+    <string name="line_next_pass_to">Próximo paso: %1$s hacia %2$s</string>
+    <string name="line_no_pass_hours">No pasa en las próximas %1$d h</string>
+    <string name="line_no_timetables">Sin horarios publicados</string>
+    <string name="line_night">Nocturno</string>
+    <string name="search_hint">Busca una parada, línea o lugar</string>
+    <string name="settings">Ajustes</string>
+    <string name="favorites_empty">Toca la estrella en la ficha de una parada y aquí verás sus próximas llegadas.</string>
+    <string name="favorite_no_arrivals">Sin llegadas próximas</string>
+    <string name="favorite_loading">Cargando…</string>
+    <string name="favorite_edit">Editar favorito</string>
+    <string name="move_up">Subir</string>
+    <string name="move_down">Bajar</string>
+    <string name="favorites_edit">Editar favoritos</string>
+    <string name="favorites_edit_hint">Arrastra para cambiar el orden</string>
+    <string name="favorite_edit_named">Editar %1$s</string>
+    <string name="favorite_remove_named">Quitar %1$s</string>
+    <string name="done">Listo</string>
+    <string name="nearby_permission">Mira las paradas que tienes alrededor. Tu ubicación solo se usa para pedirlas y nunca se guarda.</string>
+    <string name="nearby_use_location">Usar mi ubicación</string>
+    <string name="nearby_locating">Buscando tu posición…</string>
+    <string name="nearby_no_location">No se pudo obtener tu posición. Comprueba que la ubicación está activada.</string>
+    <string name="nearby_disabled">La ubicación está desactivada en este móvil.</string>
+    <string name="nearby_denied">Sin permiso de ubicación no se pueden mostrar las paradas cercanas.</string>
+    <string name="nearby_empty">No hay paradas a menos de 500 m</string>
+    <string name="refresh_nearby">Actualizar paradas cercanas</string>
+
+    <string name="favorite_add">Guardar en favoritos</string>
+    <string name="favorite_remove">Quitar de favoritos</string>
+    <string name="favorite_added">Guardada en favoritos</string>
+    <string name="favorite_removed">Quitada de favoritos</string>
+    <string name="undo">Deshacer</string>
+    <string name="edit">Editar</string>
+    <string name="favorite_alias">Nombre (opcional)</string>
+    <string name="favorite_lines">Líneas que se ven en el inicio</string>
+    <string name="favorite_lines_hint">Si no eliges ninguna, se ven todas.</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="remove">Quitar</string>
+
+    <string name="search_lines">Líneas</string>
+    <string name="search_stops">Paradas</string>
+    <string name="search_no_results">No hay resultados para «%1$s»</string>
+    <string name="search_degraded">Alguna red no responde: puede que falten resultados.</string>
+    <string name="search_more">Se muestran %1$d de %2$d. Escribe más para afinar.</string>
+    <string name="search_prompt">Escribe el nombre o el código de una parada, una línea o una calle.</string>
+    <string name="stop_result_subtitle">%1$s · %2$s</string>
+    <string name="clear_search">Borrar búsqueda</string>
+
+    <string name="settings_favorites">Copia de los favoritos</string>
+    <string name="settings_favorites_body">Un archivo con tus favoritos, en el mismo formato que madmovil.es: puedes abrirlo en la web o en otro móvil.</string>
+    <string name="export_file">Exportar archivo</string>
+    <string name="import_file">Importar archivo</string>
+    <string name="export_empty">Todavía no tienes favoritos que exportar.</string>
+    <string name="export_done">Favoritos exportados</string>
+    <string name="export_error">No se pudo guardar el archivo.</string>
+    <string name="import_title">Importar favoritos</string>
+    <string name="import_question">%1$s
+
+En cada parada gana la copia guardada más reciente.</string>
+    <string name="import_button">Importar</string>
+    <string name="import_done">Importación completada: %1$s</string>
+    <string name="import_invalid">El archivo no es una copia válida de favoritos.</string>
+    <string name="import_unsupported">El archivo usa una versión del formato (%1$s) que esta app no entiende.</string>
+    <plurals name="import_new">
+        <item quantity="one">%d nueva</item>
+        <item quantity="many">%d nuevas</item>
+        <item quantity="other">%d nuevas</item>
+    </plurals>
+    <plurals name="import_replaced">
+        <item quantity="one">%d sustituida</item>
+        <item quantity="many">%d sustituidas</item>
+        <item quantity="other">%d sustituidas</item>
+    </plurals>
+    <plurals name="import_unchanged">
+        <item quantity="one">%d sin cambios</item>
+        <item quantity="many">%d sin cambios</item>
+        <item quantity="other">%d sin cambios</item>
+    </plurals>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">El del sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_privacy">Privacidad</string>
+    <string name="settings_privacy_body">Sin anuncios, sin analítica, sin cuentas. Los favoritos se quedan en este móvil; si activas la sincronización, solo sale una copia cifrada que nadie puede leer sin tu código. Tu ubicación solo se envía, como coordenadas, cuando pides las paradas cercanas, y nunca se guarda. Las peticiones llevan un identificador anónimo que cambia cada día.</string>
+    <string name="settings_privacy_policy">Política de privacidad</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_version">Versión %1$s</string>
+    <string name="settings_data">Datos: EMT Madrid, Consorcio Regional de Transportes de Madrid (CRTM) y Renfe, a través de madmovil.es. Código abierto con licencia MIT. Iconos: Material Symbols de Google (Apache 2.0).</string>
+    <string name="settings_source_code">Código fuente en GitHub</string>
+    <string name="problem_offline_short">Sin conexión</string>
+    <string name="stop_code">parada %1$s</string>
+    <string name="share_line">Compartir línea</string>
+    <string name="share_line_text">Línea %1$s (%2$s): paradas y horario %3$s</string>
+    <string name="towards">Hacia %1$s</string>
+    <string name="line_stops">Paradas</string>
+    <string name="line_hours">Horario</string>
+    <string name="line_incidents">Avisos</string>
+    <string name="line_span">%1$s: %2$s–%3$s</string>
+    <string name="line_span_today">Primera %1$s · última %2$s</string>
+    <string name="line_no_schedule">Esta red no tiene horarios publicados ahora mismo.</string>
+    <string name="line_freq_title">Frecuencias aproximadas</string>
+    <string name="line_freq_note">Estimación con los datos del último horario publicado (%1$s), no un horario. Los trenes pueden pasar con otra frecuencia.</string>
+    <string name="line_freq_note_undated">Estimación con los datos del último horario publicado, no un horario. Los trenes pueden pasar con otra frecuencia.</string>
+    <string name="line_freq_band">%1$s–%2$s · cada %3$d min</string>
+    <string name="days_range">%1$s a %2$s</string>
+    <string name="days_pair">%1$s y %2$s</string>
+    <string-array name="day_names">
+        <item>lunes</item>
+        <item>martes</item>
+        <item>miércoles</item>
+        <item>jueves</item>
+        <item>viernes</item>
+        <item>sábado</item>
+        <item>domingo</item>
+    </string-array>
+    <string name="line_incident_dates">Del %1$s al %2$s</string>
+    <string name="open_document">Abrir documento</string>
+    <string name="line_stop_a11y">%1$d. %2$s, parada %3$s</string>
+    <plurals name="line_stop_count">
+        <item quantity="one">%1$s · %2$d parada</item>
+        <item quantity="many">%1$s · %2$d paradas</item>
+        <item quantity="other">%1$s · %2$d paradas</item>
+    </plurals>
+    <string name="day_weekday_title">Laborables</string>
+    <string name="day_saturday_title">Sábados</string>
+    <string name="day_holiday_title">Domingos y festivos</string>
+    <plurals name="line_incidents_a11y">
+        <item quantity="one">Avisos, %d aviso</item>
+        <item quantity="many">Avisos, %d avisos</item>
+        <item quantity="other">Avisos, %d avisos</item>
+    </plurals>
+    <string name="expanded">desplegado</string>
+    <string name="collapsed">plegado</string>
+    <string name="expand">Desplegar</string>
+    <string name="collapse">Plegar</string>
+    <!-- Sincronización de favoritos (M5): misma copia cifrada y código que madmovil.es -->
+    <string name="close">Cerrar</string>
+    <string name="sync_title">Sincronización entre dispositivos</string>
+    <string name="sync_body">Guarda una copia cifrada de tus favoritos en la nube, asociada a un código secreto: quien lo tenga puede leerla y actualizarla desde cualquier dispositivo, también desde la web. Ni la app ni el servidor pueden leer tus favoritos sin el código.</string>
+    <string name="sync_warnings">Si pierdes el código no hay recuperación: nadie puede recrearlo. La copia se borra sola si pasan 6 meses sin sincronizar.</string>
+    <string name="sync_create">Crear código de sincronización</string>
+    <string name="sync_enter">Ya tengo un código</string>
+    <string name="sync_enter_body">Escribe o pega el código de 24 caracteres que creaste en la web o en otro móvil.</string>
+    <string name="sync_activate">Activar</string>
+    <string name="sync_code_label">Código de sincronización</string>
+    <string name="sync_invalid_code">El código no es válido: son 24 caracteres (números y letras sin I, L, O ni U).</string>
+    <string name="sync_activated">Sincronización activada</string>
+    <string name="sync_now">Sincronizar ahora</string>
+    <string name="sync_show_code">Ver código</string>
+    <string name="sync_forget">Olvidar en este móvil</string>
+    <string name="sync_forget_confirm">¿Dejar de sincronizar en este móvil? Tus favoritos se quedan aquí y la copia cifrada sigue en la nube (podrás recuperarla con el código).</string>
+    <string name="sync_forget_button">Olvidar</string>
+    <string name="sync_delete_remote">Borrar copia remota</string>
+    <string name="sync_delete_confirm">Se borrará definitivamente la copia cifrada de la nube, para todos los dispositivos. Si no tienes los favoritos en ningún otro sitio, se pierden. ¿Continuar?</string>
+    <string name="sync_delete_button">Borrar</string>
+    <string name="sync_deleted">Copia remota borrada</string>
+    <string name="sync_delete_error">No se pudo borrar la copia remota; inténtalo de nuevo.</string>
+    <string name="sync_active">Sincronización activa en este móvil.</string>
+    <string name="sync_last">Última sincronización: %1$s</string>
+    <string name="sync_last_never">Aún no se ha sincronizado nada.</string>
+    <string name="sync_syncing">Sincronizando…</string>
+    <string name="sync_error_line">Error de sincronización: %1$s</string>
+    <string name="sync_create_failed">No se pudo crear la copia: %1$s</string>
+    <string name="sync_code_title">Tu código de sincronización</string>
+    <string name="sync_created_body">Apúntalo ahora en un sitio seguro. Escríbelo en la web o en otro móvil para compartir tus favoritos. Sin él no hay recuperación.</string>
+    <string name="sync_code_body">Escríbelo en la web o en otro móvil para compartir tus favoritos. Quien tenga este código puede leerlos y cambiarlos.</string>
+    <string name="sync_copy">Copiar</string>
+    <string name="sync_share">Compartir</string>
+    <string name="sync_copied">Código copiado</string>
+    <string name="sync_err_network">sin conexión con el servidor</string>
+    <string name="sync_err_not_found">la copia remota ya no existe (¿borrada o caducada?)</string>
+    <string name="sync_err_exists">ya existe una copia con este código</string>
+    <string name="sync_err_corrupt">la copia no se pudo descifrar</string>
+    <string name="sync_err_too_big">tus favoritos no caben (límite de unos 9 KB)</string>
+    <string name="sync_err_forbidden">verificación anti-bot rechazada</string>
+    <string name="sync_err_rate_limited">demasiadas peticiones; se reintenta en un minuto</string>
+    <string name="sync_err_error">error inesperado del servidor</string>
+    <string name="sync_not_found">No existe ninguna copia con ese código: puede que se borrara o que caducara por inactividad.</string>
+    <string name="sync_corrupt">La copia existe pero no se ha podido descifrar con ese código.</string>
+    <string name="sync_too_big">Tus favoritos no caben en la copia de sincronización (unos 9 KB): quita algunos.</string>
+    <string name="sync_network_error">No se pudo conectar para sincronizar; revisa la conexión e inténtalo otra vez.</string>
+    <string name="sync_unexpected">La sincronización falló con un error inesperado; inténtalo más tarde.</string>
+    <string name="turnstile_title">Comprobación anti-bot</string>
+    <string name="turnstile_body">Crear una copia de sincronización necesita una comprobación rápida de Cloudflare Turnstile en madmovil.es. Normalmente pasa sola.</string>
+    <string name="turnstile_unsupported">El WebView de este móvil es demasiado antiguo para la comprobación anti-bot. Crea el código en madmovil.es y escríbelo aquí.</string>
+    <string name="turnstile_load_error">No se pudo cargar la comprobación anti-bot; revisa la conexión e inténtalo otra vez.</string>
+    <string name="turnstile_failed">La comprobación anti-bot falló; inténtalo de nuevo.</string>
+
+    <!-- Mapa (M4) -->
+    <string name="map_open_route">Ver el recorrido en el mapa</string>
+    <string name="map_open_stop">Ver en el mapa</string>
+    <string name="map_centre_stop">Centrar en la parada</string>
+    <string name="map_from_you_m">a %1$d m de ti</string>
+    <string name="map_from_you_km">a %1$s km de ti</string>
+    <string name="map_title_nearby">Paradas en el mapa</string>
+    <string name="map_search_here">Buscar en esta zona</string>
+    <string name="map_zoom_in_to_search">Acerca el mapa para buscar</string>
+    <string name="map_my_location">Mi ubicación</string>
+    <string name="map_other_direction">Otro sentido</string>
+    <string name="map_close_selection">Cerrar</string>
+    <string name="map_location_denied">Sin permiso de ubicación: mueve el mapa y busca en la zona</string>
+    <string name="map_location_off">La ubicación está desactivada</string>
+    <string name="map_no_location">No se pudo obtener tu ubicación</string>
+    <string name="map_no_stops">No hay paradas en esta zona</string>
+    <string name="map_no_route">Esta línea no tiene trazado: solo sus paradas</string>
+    <string name="map_no_vehicles">Ahora no hay posición de vehículos</string>
+    <string name="map_stop_order">Parada %1$d de %2$d</string>
+    <string name="map_stop_code">parada %1$s</string>
+    <string name="map_vehicle">Vehículo</string>
+    <string name="map_vehicle_a11y">Vehículo de la línea %1$s</string>
+    <string name="map_open_stop_a11y">%1$s, %2$s. Abrir sus llegadas</string>
+    <plurals name="map_a11y_route">
+        <item quantity="one">Mapa de la línea %1$s hacia %2$s con %3$d parada</item>
+        <item quantity="many">Mapa de la línea %1$s hacia %2$s con %3$d paradas</item>
+        <item quantity="other">Mapa de la línea %1$s hacia %2$s con %3$d paradas</item>
+    </plurals>
+    <plurals name="map_stops">
+        <item quantity="one">%1$d parada</item>
+        <item quantity="many">%1$d paradas</item>
+        <item quantity="other">%1$d paradas</item>
+    </plurals>
+    <plurals name="map_vehicles">
+        <item quantity="one">%1$d vehículo en el mapa · %2$s</item>
+        <item quantity="many">%1$d vehículos en el mapa · %2$s</item>
+        <item quantity="other">%1$d vehículos en el mapa · %2$s</item>
+    </plurals>
+    <plurals name="map_a11y_nearby">
+        <item quantity="one">Mapa con %1$d parada</item>
+        <item quantity="many">Mapa con %1$d paradas</item>
+        <item quantity="other">Mapa con %1$d paradas</item>
+    </plurals>
+    <plurals name="map_a11y_vehicles">
+        <item quantity="one">Mapa de la parada con %1$d vehículo</item>
+        <item quantity="many">Mapa de la parada con %1$d vehículos</item>
+        <item quantity="other">Mapa de la parada con %1$d vehículos</item>
+    </plurals>
+    <!-- Arrival alert (M6) -->
+    <string name="alert_channel_tracking">Avisos de llegada en curso</string>
+    <string name="alert_channel_tracking_desc">Cuenta atrás del autobús o tren que esperas</string>
+    <string name="alert_channel_due">Avisos de llegada</string>
+    <string name="alert_channel_due_desc">Suena cuando tu autobús o tren está cerca</string>
+    <string name="alert_title">%1$s → %2$s</string>
+    <string name="alert_title_no_destination">Línea %1$s</string>
+    <plurals name="alert_tracking_text">
+        <item quantity="one">Llega a las %2$s · aviso %1$d minuto antes</item>
+        <item quantity="many">Llega a las %2$s · aviso %1$d minutos antes</item>
+        <item quantity="other">Llega a las %2$s · aviso %1$d minutos antes</item>
+    </plurals>
+    <string name="alert_scheduled">%1$s (horario)</string>
+    <string name="alert_cancel">Cancelar aviso</string>
+    <string name="alert_due_title">%1$s llega en %2$d min</string>
+    <string name="alert_due_now_title">%1$s está llegando</string>
+    <string name="alert_due_text">Hacia %1$s · llega a las %2$s</string>
+    <string name="alert_due_text_no_destination">Llega a las %1$s</string>
+    <string name="alert_ended_title">Aviso del %1$s terminado</string>
+    <string name="alert_lost_text">Ya no aparece en las llegadas: puede que haya pasado o que se haya caído de los datos en tiempo real. Mira el tablón.</string>
+    <string name="alert_canceled_text">El viaje de las %1$s se ha cancelado.</string>
+    <string name="alert_expired_text">En una hora no llegó a estar a %1$d min.</string>
+    <string name="alert_restart_failed">El móvil ha parado el aviso. Abre la parada para ponerlo otra vez.</string>
+    <string name="alert_sheet_title">Aviso de llegada</string>
+    <string name="alert_sheet_body">Te llegará una notificación cuando esté así de cerca, aunque tengas la pantalla apagada. Hasta entonces el móvil mira las llegadas cada 30 segundos.</string>
+    <string name="alert_threshold">%1$d min</string>
+    <plurals name="alert_threshold_a11y">
+        <item quantity="one">%1$d minuto antes</item>
+        <item quantity="many">%1$d minutos antes</item>
+        <item quantity="other">%1$d minutos antes</item>
+    </plurals>
+    <string name="alert_start">Activar aviso</string>
+    <plurals name="alert_active">
+        <item quantity="one">Aviso puesto: %1$d minuto antes.</item>
+        <item quantity="many">Aviso puesto: %1$d minutos antes.</item>
+        <item quantity="other">Aviso puesto: %1$d minutos antes.</item>
+    </plurals>
+    <plurals name="alert_full">
+        <item quantity="one">Ya tienes %1$d aviso. Cancélalo para poner otro.</item>
+        <item quantity="many">Ya tienes %1$d avisos. Cancela uno para poner otro.</item>
+        <item quantity="other">Ya tienes %1$d avisos. Cancela uno para poner otro.</item>
+    </plurals>
+    <string name="alert_started">Aviso puesto</string>
+    <string name="alert_canceled_snack">Aviso cancelado</string>
+    <string name="alert_notifications_off">Permite las notificaciones para recibir avisos de llegada</string>
+    <string name="alert_open_settings">Ajustes</string>
+    <string name="alert_row_action">Poner un aviso de llegada</string>
+    <string name="alert_row_action_edit">Ver el aviso de llegada</string>
+    <string name="alert_row_set">aviso puesto</string>
+    <string name="pin_stop">Añadir a la pantalla de inicio</string>
+    <string name="pin_added">Añadida a la pantalla de inicio (puede estar en otra página)</string>
+    <string name="pin_already">Esta parada ya está en tu pantalla de inicio</string>
+    <string name="pin_failed">Tu pantalla de inicio no admite accesos directos</string>
+    <string name="pin_blocked_miui">No se ha añadido: permite «Accesos directos de la pantalla de inicio» en los permisos de la app</string>
+    <!-- Widget and shortcuts (M6) -->
+    <string name="widget_name">Parada favorita</string>
+    <string name="widget_description">Próximas llegadas a una de tus paradas favoritas</string>
+    <string name="widget_refresh">Actualizar llegadas</string>
+    <string name="widget_updating">Actualizando…</string>
+    <string name="widget_updated">Actualizado a las %1$s</string>
+    <string name="widget_scheduled">%1$s · horario</string>
+    <string name="widget_failed">No se pudo actualizar · datos de las %1$s</string>
+    <string name="widget_no_arrivals">Ahora no hay llegadas</string>
+    <string name="widget_not_set">Quita este widget y vuelve a añadirlo para elegir una parada.</string>
+    <string name="widget_row_a11y">Línea %1$s hacia %2$s, %3$s</string>
+    <string name="widget_config_title">Parada del widget</string>
+    <string name="widget_config_hint">Elige una de tus paradas favoritas. El widget muestra sus líneas tal como las elegiste en el inicio.</string>
+    <string name="widget_config_empty">Todavía no tienes paradas favoritas. Guarda una con la estrella de su ficha y vuelve a añadir el widget.</string>
+    <string name="no_data">Sin datos</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_nearby">Cerca</string>
+    <string name="nav_map">Mapa</string>
+    <string name="favorites_empty_title">Guarda tus paradas</string>
+    <string name="favorites_empty_action">Buscar una parada</string>
+    <string name="nearby_title">Paradas a menos de 500 m</string>
+    <string name="arrival_then_a11y">luego %1$s</string>
+    <string name="distance_m">%1$d m</string>
+    <string name="stale_a11y">Sin actualizar desde las %1$s</string>
+    <string name="recents_title">Recientes</string>
+    <string name="recents_clear">Borrar</string>
+    <string name="recents_clear_a11y">Borrar recientes</string>
+    <string name="settings_clear_recents">Borrar recientes</string>
+    <string name="settings_recents_cleared">Recientes borrados</string>
+    <string name="settings_recents_summary">Las últimas paradas y líneas que abriste. Solo están en este móvil.</string>
+    <string name="more_options">Más opciones</string>
+    <string name="stop_number">Parada\u00A0%1$s</string>
+    <string name="fare_zone">Zona %1$s</string>
+    <string name="accessibility_total">Accesible</string>
+    <string name="accessibility_partial">Accesibilidad parcial</string>
+    <string name="accessibility_none">No accesible</string>
+    <string name="accessibility_none_stop">Parada sin adaptar</string>
+    <string name="accessibility_total_station">Según el Consorcio de Transportes, esta estación es accesible para personas con movilidad reducida.</string>
+    <string name="accessibility_total_stop">Según el Consorcio de Transportes, esta parada está adaptada para personas con movilidad reducida.</string>
+    <string name="accessibility_partial_station">Según el Consorcio de Transportes, esta estación es accesible solo en parte: algunos accesos, andenes o líneas pueden tener escaleras.</string>
+    <string name="accessibility_partial_stop">Según el Consorcio de Transportes, esta parada está adaptada solo en parte.</string>
+    <string name="accessibility_none_station_info">Según el Consorcio de Transportes, esta estación no es accesible: cuenta con escaleras.</string>
+    <string name="accessibility_none_stop_info">Según el Consorcio de Transportes, esta parada no está adaptada (bordillo, andén).</string>
+    <string name="accessibility_stop_not_buses">Se refiere a la parada, no a los autobuses.</string>
+    <string name="accessibility_as_of">Datos de %1$s. Aquí no aparecen los ascensores ni las escaleras mecánicas averiados.</string>
+    <string name="accessibility_no_date">Aquí no aparecen los ascensores ni las escaleras mecánicas averiados.</string>
+    <string name="network_in_town">%1$s de %2$s</string>
+    <string name="strip_offline">Sin conexión · datos de las %1$s</string>
+    <string name="strip_stale">Sin datos nuevos · datos de las %1$s</string>
+    <!-- Precios (GET /fares) -->
+    <string name="fare_single">Sencillo %1$s</string>
+    <string name="fare_single_from">Sencillo desde %1$s</string>
+    <string name="fare_range">%1$s–%2$s</string>
+    <string name="fare_free">Gratis</string>
+    <string name="fares_title">Billetes y precios</string>
+    <string name="fares_valid_from">Precios en vigor desde el %1$s.</string>
+    <string name="fares_reviewed">Comprobados con las fuentes oficiales el %1$s.</string>
+    <string name="fares_names_note">Los nombres y las notas de cada título son los oficiales.</string>
+    <string name="fares_upcoming_intro">Cambio aprobado desde el %1$s: %2$s.</string>
+    <string name="fares_upcoming">Desde el %1$s: %2$s</string>
+    <string name="fares_unknown_resolution">El BOCM ha publicado precios nuevos que aún no aparecen aquí. Consulta las fuentes oficiales.</string>
+    <string name="fares_this_stop">En esta parada</string>
+    <string name="fares_single_emt">Sencillos · Autobuses EMT</string>
+    <string name="fares_single_rail">Sencillos · Metro y Metro Ligero</string>
+    <string name="fares_single_bus">Sencillos · Autobuses urbanos e interurbanos</string>
+    <string name="fares_single_cercanias">Sencillos · Cercanías</string>
+    <string name="fares_single_other">Sencillos · Otros</string>
+    <string name="fares_cercanias_note">Renfe cobra según el número de sus propias zonas que recorres (de 1 a 7). No son las zonas A a E2 del Consorcio, así que no se indica la zona de cada estación.</string>
+    <string name="fares_ten_trips">Billetes de 10 viajes</string>
+    <string name="fares_pass30">Abonos de 30 días</string>
+    <string name="fares_young_free">Jóvenes, niños y mayores de 65</string>
+    <string name="fares_tourist">Billetes turísticos</string>
+    <string name="fares_supplement">Suplementos</string>
+    <string name="fares_other">Otros títulos</string>
+    <string name="fares_sources">Fuentes</string>
+    <string name="fares_error">No se han podido cargar los precios.</string>
+    <string name="settings_fares">Precios</string>
+    <string name="settings_fares_body">Sencillos, billetes de 10 viajes y abonos de todas las redes, según las fuentes oficiales.</string>
+    <string name="settings_fares_button">Ver precios</string>
+</resources>

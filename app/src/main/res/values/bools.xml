@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Stop and line screens with the map beside them (wide tablets, see values-sw600dp-w840dp). -->
+    <bool name="two_pane">false</bool>
+</resources>

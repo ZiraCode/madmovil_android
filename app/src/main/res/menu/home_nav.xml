@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home destinations (bottom bar). The map item is hidden without OpenGL ES 3.0. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_favorites"
+        android:icon="@drawable/ic_star"
+        android:title="@string/nav_favorites" />
+    <item
+        android:id="@+id/nav_nearby"
+        android:icon="@drawable/ic_near_me"
+        android:title="@string/nav_nearby" />
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@drawable/ic_map"
+        android:title="@string/nav_map" />
+</menu>

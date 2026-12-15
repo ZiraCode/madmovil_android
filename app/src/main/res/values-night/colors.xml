@@ -1,0 +1,27 @@
+<resources>
+    <!-- Material 3 palette, dark theme (generated together with the light
+         one from #8A4A2B: same md_* names) -->
+    <color name="md_primary">#FFB695</color>
+    <color name="md_on_primary">#542105</color>
+    <color name="md_primary_container">#713619</color>
+    <color name="md_on_primary_container">#FFDBCC</color>
+    <color name="md_secondary">#E6BEAD</color>
+    <color name="md_on_secondary">#442A1F</color>
+    <color name="md_secondary_container">#5D4034</color>
+    <color name="md_on_secondary_container">#FFDBCC</color>
+    <color name="md_surface">#1A120E</color>
+    <color name="md_on_surface">#F1DFD8</color>
+    <color name="md_on_surface_variant">#D8C2BA</color>
+    <color name="md_surface_container_lowest">#140C09</color>
+    <color name="md_surface_container_low">#221A16</color>
+    <color name="md_surface_container">#271E1A</color>
+    <color name="md_surface_container_high">#322824</color>
+    <color name="md_surface_container_highest">#3D332E</color>
+    <color name="md_outline">#A08D85</color>
+    <color name="md_outline_variant">#52443D</color>
+
+    <!-- Home header band: primary container tone, so it doesn't glare at night -->
+    <color name="home_band">@color/md_primary_container</color>
+    <color name="on_home_band">@color/md_on_primary_container</color>
+    <color name="home_search">@color/md_surface_container_high</color>
+</resources>

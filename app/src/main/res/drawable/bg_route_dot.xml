@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stop dot on the line diagram: surface fill, ring tinted with the line colour in code. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="?attr/colorSurface" />
+    <stroke
+        android:width="3dp"
+        android:color="#FFFFFFFF" />
+    <size
+        android:width="14dp"
+        android:height="14dp" />
+</shape>
