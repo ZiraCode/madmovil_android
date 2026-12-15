@@ -95,7 +95,7 @@ android {
 dependencies {
     // 1.17: NotificationCompat.setRequestPromotedOngoing (Android 16 Live Updates) on compileSdk 36
     implementation("androidx.core:core-ktx:1.17.0")
-    implementation("androidx.appcompat:appcompat:1.7.1")
+    implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("com.google.android.material:material:1.14.0")
     implementation("androidx.recyclerview:recyclerview:1.3.2")
 
