@@ -109,7 +109,7 @@ dependencies {
     implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
-    implementation("com.squareup.okhttp3:okhttp:5.1.0")
+    implementation("com.squareup.okhttp3:okhttp:5.4.0")
     // WebView message listener for the Turnstile page (creating the sync vault, M5)
     implementation("androidx.webkit:webkit:1.18.0")
     // Maps (M4): vector tiles from our own PMTiles on tiles.madmovil.es, no key, no Google.
@@ -120,7 +120,7 @@ dependencies {
     // JVM unit tests
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.10.2")
-    testImplementation("com.squareup.okhttp3:mockwebserver3:5.1.0")
+    testImplementation("com.squareup.okhttp3:mockwebserver3:5.4.0")
 
     // Smoke tests on the emulator: ./gradlew connectedDebugAndroidTest
     androidTestImplementation("androidx.test:core:1.7.0")
