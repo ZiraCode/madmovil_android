@@ -1,12 +1,40 @@
 version: 2
 updates:
-  # Gradle dependencies (versions are pinned on purpose: review each update)
+  # Gradle dependencies (versions are pinned on purpose: review each update).
   - package-ecosystem: gradle
     directory: /
     schedule:
       interval: weekly
-  # CI actions
+    groups:
+      # okhttp and mockwebserver3 must move together.
+      okhttp:
+        patterns: ["com.squareup.okhttp3:*"]
+    ignore:
+      # Toolchain: AGP 9, Gradle 9.6+, Kotlin 2.3+ and compileSdk 37 are
+      # upgraded together on purpose, not one by one.
+      - dependency-name: "gradle-wrapper"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "com.android.*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "org.jetbrains.kotlin*"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      # 1.10+ needs a newer Kotlin than 2.2.
+      - dependency-name: "org.jetbrains.kotlinx:kotlinx-serialization-json"
+        versions: [">=1.10"]
+      # 5.5+ (okhttp-android) needs compileSdk 37.
+      - dependency-name: "com.squareup.okhttp3:*"
+        versions: [">=5.5"]
+
+  # CI actions, in a single pull request.
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+    ignore:
+      # v6 requires accepting Gradle's terms of use for a proprietary
+      # caching component: stay on v5.
+      - dependency-name: "gradle/actions"
+        versions: [">=6"]
