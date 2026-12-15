@@ -2,7 +2,8 @@
 <!-- Home screen widget: a favourite stop and its next three arrivals. Tap
      the stop to open it, the refresh button to ask again. Each row: line
      chip, destination, countdown and clock time; the countdown is a system
-     Chronometer, right between refreshes without the app running. Rows are
+     Chronometer, right between refreshes without the app running, and gives
+     way to "Due" in its last minute (the widget redraws itself then). Rows are
      spelled out (no include): RemoteViews needs a unique id per view. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
@@ -130,6 +131,19 @@
             android:textSize="14sp"
             android:textStyle="bold" />
 
+        <!-- "Due" in place of the countdown in its last minute: a Chronometer
+             would count on below zero. -->
+        <TextView
+            android:id="@+id/due0"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/arriving"
+            android:textColor="@color/md_on_surface"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
         <TextView
             android:id="@+id/clock0"
             android:layout_width="wrap_content"
@@ -201,6 +215,19 @@
             android:textSize="14sp"
             android:textStyle="bold" />
 
+        <!-- "Due" in place of the countdown in its last minute: a Chronometer
+             would count on below zero. -->
+        <TextView
+            android:id="@+id/due1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/arriving"
+            android:textColor="@color/md_on_surface"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
         <TextView
             android:id="@+id/clock1"
             android:layout_width="wrap_content"
@@ -271,6 +298,19 @@
             android:textColor="@color/md_on_surface"
             android:textSize="14sp"
             android:textStyle="bold" />
+
+        <!-- "Due" in place of the countdown in its last minute: a Chronometer
+             would count on below zero. -->
+        <TextView
+            android:id="@+id/due2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/arriving"
+            android:textColor="@color/md_on_surface"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
 
         <TextView
             android:id="@+id/clock2"

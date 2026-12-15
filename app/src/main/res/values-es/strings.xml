@@ -379,6 +379,7 @@ En cada parada gana la copia guardada más reciente.</string>
     <string name="widget_scheduled">%1$s · horario</string>
     <string name="widget_failed">No se pudo actualizar · datos de las %1$s</string>
     <string name="widget_no_arrivals">Ahora no hay llegadas</string>
+    <string name="widget_no_more">No quedan llegadas de la última actualización · toca ↻</string>
     <string name="widget_not_set">Quita este widget y vuelve a añadirlo para elegir una parada.</string>
     <string name="widget_row_a11y">Línea %1$s hacia %2$s, %3$s</string>
     <string name="widget_config_title">Parada del widget</string>
