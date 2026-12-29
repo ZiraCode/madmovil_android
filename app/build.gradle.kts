@@ -115,7 +115,7 @@ dependencies {
     // Maps (M4): vector tiles from our own PMTiles on tiles.madmovil.es, no key, no Google.
     // OpenGL ES build: works on every device (the default artifact is Vulkan,
     // weak or missing on some Android 7-8 phones and on emulators).
-    implementation("org.maplibre.gl:android-sdk-opengl:13.8.0")
+    implementation("org.maplibre.gl:android-sdk-opengl:13.8.1")
 
     // JVM unit tests
     testImplementation("junit:junit:4.13.2")
